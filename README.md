@@ -75,3 +75,12 @@ The optimized parameters successfully resolved all steric clashes, yielding a hi
 ### Final Optimized Binding Mode
 ![Optimized Output](images/Output.png)
 *Figure 2: The final conformation of the Thanatin peptide (colored mesh) bound stably inside the target binding pocket of the BamA receptor.*
+
+
+## Structural Validation & Renders
+
+### 1. Repaired BamA - Thanatin Docking Pose
+![Docking Pose](assets/bama_render.png)
+
+### 2. Ramachandran Plot (Swiss-Model Validation)
+![Ramachandran Plot](assets/ramachandran.png)
