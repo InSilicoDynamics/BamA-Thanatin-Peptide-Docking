@@ -84,3 +84,7 @@ The optimized parameters successfully resolved all steric clashes, yielding a hi
 
 ### 2. Ramachandran Plot (Swiss-Model Validation)
 ![Ramachandran Plot](assets/ramachandran.png)
+
+---
+
+[inSilico Dynamics: molecular docking service](https://insilico-dynamics.com/molecular-docking/)
